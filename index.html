@@ -209,7 +209,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 /* Прогресс — по тому, сколько упакованных проектов уже скачано и разобрано браузером */
 (function(){
   var NAMES = [['ielts','Assel IELTS'],['prime-shop','Prime Store'],['2gis','2GIS Scraper'],['qazauto','QazAuto.Shop'],['isntest','ISN Test AI'],
-               ['miniapp','QA Bot Console'],['gamif','Геймификация'],['zerdeli-crm','Zerdeli-Capital'],['portal-web','Корпоративный портал']];
+               ['miniapp','Bot Console'],['gamif','Геймификация'],['zerdeli-crm','Zerdeli-Capital'],['portal-web','Корпоративный портал']];
   var list = document.getElementById('bootList'), bar = document.getElementById('bootBar'), txt = document.getElementById('bootText'), pct = document.getElementById('bootPct');
   NAMES.forEach(function(n){ var s = document.createElement('span'); s.textContent = n[1]; s.dataset.pk = n[0]; list.appendChild(s); });
   // Размеры упакованных проектов — прогресс по объёму, а не по штукам (крупные проекты весят в разы больше)
@@ -245,7 +245,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 <header class="top">
   <div class="who">
     <h1>Портфолио · Исин Руслан</h1>
-    <p><b>Python разработчик</b>, Астана. Инструменты для QA, Telegram-боты и mini apps, магазины и игровые прототипы. Каждый проект запускается прямо на этой странице: нажимайте кнопки внутри экрана.</p>
+    <p><b>Python разработчик</b>, Астана. Рабочие инструменты, Telegram-боты и mini apps, магазины и игровые прототипы. Каждый проект запускается прямо на этой странице: нажимайте кнопки внутри экрана.</p>
   </div>
   <div class="meta">
     <span><b>11</b>проектов</span>
@@ -310,7 +310,7 @@ const P = [
   try:['#bug — бот заведёт задачу в Jira.','/stress → выберите стенд и посмотрите отчёт.','/jira — пошаговый диалог регистрации дефекта.','Кнопки «Фоновые события» — уведомления, которые бот шлёт сам.'],
   stack:['Python','aiogram 3','aiohttp','Jira REST v3','Confluence API','Gemini','Locust','Render'],},
 
- {id:'console', group:'Мои проекты', name:'QA Bot Console', sub:'Telegram Mini App к боту', kind:'packed', badge:'live', repo:'telegramminiapp', url:'Telegram Mini App', dev:'mobile', pk:'miniapp',
+ {id:'console', group:'Мои проекты', name:'Bot Console', sub:'Telegram Mini App к боту', kind:'packed', badge:'live', repo:'telegramminiapp', url:'Telegram Mini App', dev:'mobile', pk:'miniapp',
   what:'Консоль бота внутри Telegram: дашборд задач спринта, статусы стендов, прогоны автотестов, создание бага, участники команды, вопросы к документации, месячный отчёт и релизы.',
   how:["Чтобы понять состояние спринта, приходилось открывать Jira, GitHub и Confluence по отдельности. Консоль собирает всё на одном экране в Telegram.", "Статус стендов и прогонов автотестов виден с телефона, без ноутбука и VPN."],
   try:['Нижнее меню: Обзор, Стенды, Автотесты, Баг, Команда, Спросить, Отчёт, Релизы.','Вкладка «Баг» — форма создания задачи.'],
